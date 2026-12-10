@@ -32,46 +32,46 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-09 by Central Bank of Egypt — 36 rates. Updated 2026-12-09.</summary>
+<summary>Table as text: published 2026-12-10 by Central Bank of Egypt — 36 rates. Updated 2026-12-10.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | EGP | buy | 14.7166 |
-| AED | EGP | sell | 14.7561 |
-| AUD | EGP | buy | 35.5848 |
-| AUD | EGP | sell | 35.6808 |
-| BHD | EGP | buy | 143.3531 |
-| BHD | EGP | sell | 143.756 |
-| CAD | EGP | buy | 37.9257 |
-| CAD | EGP | sell | 38.0249 |
-| CHF | EGP | buy | 63.2229 |
-| CHF | EGP | sell | 63.406 |
-| CNY | EGP | buy | 8.0981 |
-| CNY | EGP | sell | 8.1194 |
-| DKK | EGP | buy | 7.8619 |
-| DKK | EGP | sell | 7.8832 |
-| EUR | EGP | buy | 58.7638 |
-| EUR | EGP | sell | 58.9242 |
-| GBP | EGP | buy | 70.4506 |
-| GBP | EGP | sell | 70.6462 |
-| JOD | EGP | buy | 76.1346 |
-| JOD | EGP | sell | 76.544 |
-| JPY | EGP | buy | 0.335166 |
-| JPY | EGP | sell | 0.336061 |
-| KWD | EGP | buy | 174.6827 |
-| KWD | EGP | sell | 175.1839 |
-| NOK | EGP | buy | 5.4803 |
-| NOK | EGP | sell | 5.5009 |
-| OMR | EGP | buy | 140.3931 |
-| OMR | EGP | sell | 140.7651 |
-| QAR | EGP | buy | 14.815 |
-| QAR | EGP | sell | 14.9001 |
-| SAR | EGP | buy | 14.396 |
-| SAR | EGP | sell | 14.4342 |
-| SEK | EGP | buy | 5.2233 |
-| SEK | EGP | sell | 5.2391 |
-| USD | EGP | buy | 54.0556 |
-| USD | EGP | sell | 54.1931 |
+| AED | EGP | buy | 14.7537 |
+| AED | EGP | sell | 14.7918 |
+| AUD | EGP | buy | 35.6877 |
+| AUD | EGP | sell | 35.7843 |
+| BHD | EGP | buy | 143.7024 |
+| BHD | EGP | sell | 144.1077 |
+| CAD | EGP | buy | 37.8561 |
+| CAD | EGP | sell | 37.9608 |
+| CHF | EGP | buy | 63.0745 |
+| CHF | EGP | sell | 63.2577 |
+| CNY | EGP | buy | 8.121 |
+| CNY | EGP | sell | 8.1426 |
+| DKK | EGP | buy | 7.8738 |
+| DKK | EGP | sell | 7.8958 |
+| EUR | EGP | buy | 58.8528 |
+| EUR | EGP | sell | 59.0086 |
+| GBP | EGP | buy | 70.5193 |
+| GBP | EGP | sell | 70.7158 |
+| JOD | EGP | buy | 76.3201 |
+| JOD | EGP | sell | 76.7312 |
+| JPY | EGP | buy | 0.336149 |
+| JPY | EGP | sell | 0.33705 |
+| KWD | EGP | buy | 175.1084 |
+| KWD | EGP | sell | 175.6125 |
+| NOK | EGP | buy | 5.5284 |
+| NOK | EGP | sell | 5.5454 |
+| OMR | EGP | buy | 140.7352 |
+| OMR | EGP | sell | 141.1094 |
+| QAR | EGP | buy | 14.8446 |
+| QAR | EGP | sell | 14.9365 |
+| SAR | EGP | buy | 14.4311 |
+| SAR | EGP | sell | 14.4695 |
+| SEK | EGP | buy | 5.2209 |
+| SEK | EGP | sell | 5.2368 |
+| USD | EGP | buy | 54.1873 |
+| USD | EGP | sell | 54.3257 |
 
 </details>
 
